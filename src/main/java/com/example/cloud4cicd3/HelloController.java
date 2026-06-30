@@ -15,4 +15,12 @@ public class HelloController {
 
         return  "hi  cicd docker !!!  ^^^ !!! 1215 ";
     }
+
+    @ResponseBody
+    @GetMapping("/hi2")
+
+    public String  hi2(){
+
+        return  "테스트 입니다 0630 3시 10분";
+    }
 }
